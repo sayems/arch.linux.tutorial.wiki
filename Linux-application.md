@@ -110,6 +110,7 @@
 - `pulseaudio-alsa`
 - `pulseaudio-bluetooth`
 - `pycharm-professional`
+- `python-pywal`
 - `reiserfsprogs`
 - `rofi`
 - `s-nail`
