@@ -1,3 +1,9 @@
+| Application                              |                     | Description                                                                                 |
+|------------------------------------------|---------------------|---------------------------------------------------------------------------------------------|
+| [Mailspring](https://getmailspring.com/) | `yay -S mailspring` | A beautiful, fast and maintained fork of Nylas Mail ( dead) by one of the original authors. |
+|                                          |                     |                                                                                             |
+|                                          |                     |                                                                                             |
+
 - `adapta-gtk-theme`
 - `albert`
 - `alsa-plugins`
