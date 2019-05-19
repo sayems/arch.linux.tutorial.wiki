@@ -1,4 +1,4 @@
-                                                                                       |
+
 - `adapta-gtk-theme`
 - `albert`
 - `alsa-plugins`
