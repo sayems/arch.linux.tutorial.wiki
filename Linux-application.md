@@ -54,6 +54,7 @@
 - `gzip`
 - `htop`
 - `i3-gaps`
+- `i3lock-fancy-git`
 - `inetutils`
 - `intellij-idea-ultimate-edition`
 - `iproute2`
