@@ -76,6 +76,7 @@
 - `lvm2`
 - `lxappearance`
 - `m4`
+- `mailspring`
 - `make`
 - `man-db`
 - `man-pages`
