@@ -1,5 +1,6 @@
-If you are using i3, you need to make sure you install [graphical authentication agent](https://wiki.archlinux.org/index.php/Polkit#Authentication_agents) and [autostarted](https://wiki.archlinux.org/index.php/I3#Autostart) on login.
+Before you setup i3 with GNOME, you need to make sure you install GNOME [graphical authentication agent](https://wiki.archlinux.org/index.php/Polkit#Authentication_agents) and [autostarted](https://wiki.archlinux.org/index.php/I3#Autostart) on login with i3.
 
+&nbsp;
 
 Install **`polkit`** and **`polkit-gnome`**
 ```
