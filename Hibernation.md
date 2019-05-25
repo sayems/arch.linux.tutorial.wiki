@@ -17,9 +17,9 @@ NAME      TYPE      SIZE USED PRIO
 ```    
 $ sudo nano /etc/default/grub
 ```
-Find the line containing `GRUB_CMDLINE_LINUX_DEFAULT=" "` and insert `resume=/dev/sdc3` inside the double-quote 
+Find the line containing `GRUB_CMDLINE_LINUX_DEFAULT="quite"` and insert `resume=/dev/sdc3` inside the double-quote 
 ```
-GRUB_CMDLINE_LINUX="resume=/dev/sdc3"
+GRUB_CMDLINE_LINUX_DEFAULT="quiet resume=/dev/sdc3"
  ```
 
 Now save and exit file by pressing **`Ctrl-x`** + **`Enter`**
